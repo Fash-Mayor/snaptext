@@ -39,7 +39,7 @@ const paddings: PaddingOption[] = [
 ];
 
 export default function SnapText() {
-  const [text, setText] = useState<string>('// Paste your beautiful code, logs, \n// or thoughts here...\n\nconst greet = () => "Hello Week 4!";');
+  const [text, setText] = useState<string>('');
   const [activeGradient, setActiveGradient] = useState<string>(gradients[0].class);
   const [activeFont, setActiveFont] = useState<string>(fonts[0].class);
   const [activePadding, setActivePadding] = useState<string>(paddings[1].class);
@@ -90,8 +90,7 @@ export default function SnapText() {
       {/* HEADER SECTION */}
       <header className="flex flex-col md:flex-row items-start md:items-center justify-between pb-8 border-b border-[#333] mb-10 gap-4">
         <div>
-          <h1 className="mb-1 text-3xl font-bold text-white">SnapText 📸</h1>
-          <p className="text-[#aaa]">6in6 Challenge Week 4 Clutch Release</p>
+          <h1 className="text-3xl font-bold text-white">SnapText 📸</h1>
         </div>
         <div className="flex items-center justify-end w-full gap-4 md:w-auto">
           {statusText && <span className="text-sm italic text-amber-300">{statusText}</span>}
@@ -117,7 +116,7 @@ export default function SnapText() {
               value={text}
               onChange={(e: React.ChangeEvent<HTMLTextAreaElement>) => setText(e.target.value)}
               className="w-full h-64 p-4 bg-[#1E1E1E] text-[#ccc] rounded-lg border border-[#333] font-mono text-sm focus:border-amber-400 focus:ring-1 focus:ring-amber-400 focus:outline-none resize-none"
-              placeholder="Start typing or paste..."
+              placeholder={'// Paste your beautiful code, logs,\n// or thoughts here...'}
             />
           </div>
 
