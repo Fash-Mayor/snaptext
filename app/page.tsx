@@ -69,8 +69,7 @@ export default function SnapText() {
       const link = document.createElement('a');
       link.download = `snaptext-${Date.now()}.png`;
       link.href = dataUrl;
-      // Some browsers (notably Safari/iOS) only honor a synthetic click on a
-      // download link if it's actually attached to the document.
+      // Some browsers (notably Safari/iOS) only honor a synthetic click on a download link if it's actually attached to the document.
       document.body.appendChild(link);
       link.click();
       link.remove();
